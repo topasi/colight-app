@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 560" fill="none">
+<title>Aux lamp, side view</title>
+<defs>
+<linearGradient id="front" gradientUnits="userSpaceOnUse" x1="60" y1="0" x2="150" y2="0"><stop offset="0" stop-color="#0B0E15"/><stop offset="0.35" stop-color="#4A5266"/><stop offset="0.55" stop-color="#8490A8"/><stop offset="0.75" stop-color="#343B4B"/><stop offset="1" stop-color="#11141C"/></linearGradient>
+<linearGradient id="fin" gradientUnits="userSpaceOnUse" x1="0" y1="60" x2="0" y2="440"><stop offset="0" stop-color="#7A859D"/><stop offset="0.45" stop-color="#2E3443"/><stop offset="1" stop-color="#1B1F2A"/></linearGradient>
+<linearGradient id="brk" gradientUnits="userSpaceOnUse" x1="230" y1="200" x2="400" y2="500"><stop offset="0" stop-color="#4A5163"/><stop offset="1" stop-color="#242936"/></linearGradient>
+</defs>
+<g id="heatsink">
+<path d="M140 66L330 66L420 150L420 350L330 434L140 434Z" fill="#11141C" stroke="#4A5163" stroke-width="2"/>
+<path d="M146 76L322 76L340 93L340 99L146 99Z" fill="url(#fin)"/>
+<path d="M146 424L322 424L340 407L340 401L146 401Z" fill="url(#fin)"/>
+<path d="M146 110L342 110L360 127L360 133L146 133Z" fill="url(#fin)"/>
+<path d="M146 390L342 390L360 373L360 367L146 367Z" fill="url(#fin)"/>
+<path d="M146 144L362 144L380 161L380 167L146 167Z" fill="url(#fin)"/>
+<path d="M146 356L362 356L380 339L380 333L146 333Z" fill="url(#fin)"/>
+<path d="M146 178L382 178L400 195L400 201L146 201Z" fill="url(#fin)"/>
+<path d="M146 322L382 322L400 305L400 299L146 299Z" fill="url(#fin)"/>
+<path d="M146 212L402 212L420 229L420 235L146 235Z" fill="url(#fin)"/>
+<path d="M146 288L402 288L420 271L420 265L146 265Z" fill="url(#fin)"/>
+</g>
+<g id="housing">
+<path d="M92 44L144 44Q152 44 152 52L152 448Q152 456 144 456L92 456Q74 452 70 430L62 250L70 70Q74 48 92 44Z" fill="url(#front)" stroke="#596176" stroke-width="2"/>
+<path d="M70 92L96 84L96 158L66 166Z" fill="#2E3443"/>
+<path d="M70 408L96 416L96 342L66 334Z" fill="#2E3443"/>
+<path d="M118 46L118 454" stroke="#0E1119" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M132 46L132 454" stroke="#596176" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="146" y="76" width="24" height="16" rx="3" fill="#A4AEC2"/>
+<rect x="146" y="170" width="24" height="16" rx="3" fill="#A4AEC2"/>
+<rect x="146" y="314" width="24" height="16" rx="3" fill="#A4AEC2"/>
+<rect x="146" y="408" width="24" height="16" rx="3" fill="#A4AEC2"/>
+</g>
+<g id="bracket">
+<path d="M216 214Q218 194 238 194L364 194Q384 196 384 216L384 340L372 372L372 496L392 496L392 516L236 516L236 420L216 340Z" fill="url(#brk)" stroke="#6A7389" stroke-width="2"/>
+<circle cx="262" cy="246" r="24" fill="#0E1119"/>
+<circle cx="262" cy="246" r="18" fill="#C6CEDD"/>
+<path d="M272 246L267 254.7L257 254.7L252 246L257 237.3L267 237.3Z" fill="#2E3443"/>
+<circle cx="336" cy="246" r="24" fill="#0E1119"/>
+<circle cx="336" cy="246" r="18" fill="#C6CEDD"/>
+<path d="M346 246L341 254.7L331 254.7L326 246L331 237.3L341 237.3Z" fill="#2E3443"/>
+</g>
+</svg>

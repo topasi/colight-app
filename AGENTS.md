@@ -2,12 +2,15 @@ This is an Expo/React Native mobile application. Prioritize mobile-first pattern
 
 ## Project: CoLight app
 
-Phone app for the CoLight ESP32 motorcycle lighting controller (sibling repo `../colight`). Lighting modes mirror
-the firmware (`colight/lib/LightingCore/src/Types.h`); the app only requests modes, the controller arbitrates.
+Phone app for the CoLight ESP32 motorcycle lighting controller (sibling repo `../colight-controller`, GitHub `topasi/colight-controller`). Lighting modes mirror
+the firmware (`colight-controller/lib/LightingCore/src/Types.h`); the app only requests modes, the controller arbitrates.
 
 - **Tests and AI files are committed.** Test files (`*.test.ts`, `*.test.tsx`), `AGENTS.md`, `CLAUDE.md` and `.claude/`
   belong in git. Never add them to `.gitignore`. This is a project exception to the global rule.
-- Single screen for now: `src/pages/Lighting`. State lives in `src/hooks/useLighting.ts`; Bluetooth will plug in there.
+- Screens live in `src/pages`, routes in `src/app`. All screens share one `LightingProvider` (`src/contexts`); state lives in
+  `src/hooks/useLighting.ts`, the Bluetooth session in `src/services/controller.ts`. The message format is defined in
+  `colight-controller/docs/bluetooth.md`: change both repos together.
+- Features the controller cannot do yet stay visible but locked, marked with `SoonBadge`. Never show made-up readings.
 - Checks: `yarn format:check`, `yarn lint`, `yarn typecheck`, `yarn test`.
 
 ## Expo has changed — do not trust your training data

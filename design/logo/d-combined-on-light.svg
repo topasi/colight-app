@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 374 220" role="img" aria-label="CoLight">
+  <title>CoLight</title>
+  <path fill="#0A0A0A" fill-rule="evenodd" d="M20 0H80V20H28.3L20 28.3V71.7L28.3 80H80V100H20L0 80V20Z"/>
+  <path fill="#0A0A0A" fill-rule="evenodd" transform="translate(92 0)" d="M20 0H60L80 20V80L60 100H20L0 80V20ZM28.3 20L20 28.3V71.7L28.3 80H51.7L60 71.7V28.3L51.7 20Z"/>
+  <path fill="#FF5000" fill-rule="evenodd" d="M186 0H322L316 20H186ZM186 40H374L368 60H186ZM186 80H322L316 100H186Z"/>
+  <path fill="#0A0A0A" fill-rule="evenodd" transform="translate(0 120)" d="M0 0H20V71.7L28.3 80H68V100H20L0 80Z"/>
+  <path fill="#0A0A0A" fill-rule="evenodd" transform="translate(82 164)" d="M10 0L20 10V56H0V10Z"/>
+  <path fill="#FF5000" fill-rule="evenodd" transform="translate(92 126)" d="M0 -33Q4 -4 25 0Q4 4 0 33Q-4 4 -25 0Q-4 -4 0 -33Z"/>
+  <path fill="#0A0A0A" fill-rule="evenodd" transform="translate(114 120)" d="M20 0H80V20H28.3L20 28.3V71.7L28.3 80H60V62H42V44H80V100H20L0 80V20Z"/>
+  <path fill="#0A0A0A" fill-rule="evenodd" transform="translate(206 120)" d="M0 0H20V40H60V0H80V100H60V60H20V100H0Z"/>
+  <path fill="#0A0A0A" fill-rule="evenodd" transform="translate(298 120)" d="M0 0H76V20H48V100H28V20H0Z"/>
+</svg>

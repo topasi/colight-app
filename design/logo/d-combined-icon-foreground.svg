@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="CoLight">
+  <title>CoLight</title>
+  <g transform="translate(262.4 317) scale(3.9)">
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M20 0H52V20H28.3L20 28.3V71.7L28.3 80H52V100H20L0 80V20Z"/>
+  <path fill="#FF5000" fill-rule="evenodd" d="M64 0H104L98 20H64ZM64 80H104L98 100H64Z"/>
+  <path fill="#FF5000" fill-rule="evenodd" d="M54 20Q58 44 128 50Q58 56 54 80Q50 54 28 50Q50 46 54 20Z"/>
+  </g>
+</svg>

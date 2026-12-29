@@ -4,13 +4,44 @@
     "slug": "colight-app",
     "version": "1.0.0",
     "orientation": "portrait",
+    "icon": "./src/assets/images/icon.png",
     "userInterfaceStyle": "dark",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.topasi.colight"
     },
     "android": {
-      "predictiveBackGestureEnabled": false
+      "adaptiveIcon": {
+        "foregroundImage": "./src/assets/images/icon-foreground.png",
+        "monochromeImage": "./src/assets/images/icon-monochrome.png",
+        "backgroundImage": "./src/assets/images/icon-background.png",
+        "backgroundColor": "#060B1E"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.topasi.colight"
     },
-    "backgroundColor": "#000000"
+    "backgroundColor": "#090F1D",
+    "plugins": [
+      [
+        "react-native-ble-manager",
+        {
+          "isBleRequired": true,
+          "neverForLocation": true,
+          "bluetoothAlwaysPermission": "CoLight uses Bluetooth to connect to the lighting controller on your motorcycle."
+        }
+      ],
+      "expo-router",
+      "expo-font",
+      "./plugins/withShortNativePaths",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#090F1D",
+          "image": "./src/assets/images/icon-foreground.png",
+          "imageWidth": 288
+        }
+      ]
+    ],
+    "scheme": "colight"
   }
 }

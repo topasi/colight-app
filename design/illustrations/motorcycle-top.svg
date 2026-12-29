@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1140" fill="none">
+<title>Motorcycle, top view</title>
+<defs>
+<linearGradient id="tyreTop" gradientUnits="userSpaceOnUse" x1="270" y1="0" x2="330" y2="0"><stop offset="0" stop-color="#05070B"/><stop offset="0.4" stop-color="#59637A"/><stop offset="0.6" stop-color="#2E3443"/><stop offset="1" stop-color="#05070B"/></linearGradient>
+<linearGradient id="bodyL" gradientUnits="userSpaceOnUse" x1="215" y1="0" x2="300" y2="0"><stop offset="0" stop-color="#8F2C00"/><stop offset="0.3" stop-color="#FF5000"/><stop offset="0.6" stop-color="#FFA35C"/><stop offset="1" stop-color="#FF5000"/></linearGradient>
+<linearGradient id="bodyR" gradientUnits="userSpaceOnUse" x1="300" y1="0" x2="385" y2="0"><stop offset="0" stop-color="#FF5000"/><stop offset="0.45" stop-color="#D24000"/><stop offset="1" stop-color="#5E1C00"/></linearGradient>
+<linearGradient id="fenderTop" gradientUnits="userSpaceOnUse" x1="262" y1="0" x2="338" y2="0"><stop offset="0" stop-color="#8F2C00"/><stop offset="0.38" stop-color="#FFA35C"/><stop offset="0.55" stop-color="#FF5000"/><stop offset="1" stop-color="#8F2C00"/></linearGradient>
+<radialGradient id="ground" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1"><stop offset="0" stop-color="#000000" stop-opacity="0.55"/><stop offset="0.6" stop-color="#000000" stop-opacity="0.28"/><stop offset="1" stop-color="#000000" stop-opacity="0"/></radialGradient>
+<linearGradient id="seatGloss" gradientUnits="userSpaceOnUse" x1="0" y1="570" x2="0" y2="760"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.35"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+<linearGradient id="gripTop" gradientUnits="userSpaceOnUse" x1="0" y1="440" x2="0" y2="490"><stop offset="0" stop-color="#59637A"/><stop offset="0.5" stop-color="#1F2430"/><stop offset="1" stop-color="#07090E"/></linearGradient>
+<linearGradient id="seatTop" gradientUnits="userSpaceOnUse" x1="240" y1="0" x2="360" y2="0"><stop offset="0" stop-color="#07090E"/><stop offset="0.38" stop-color="#59637A"/><stop offset="0.6" stop-color="#262C39"/><stop offset="1" stop-color="#07090E"/></linearGradient>
+<linearGradient id="goldTop" gradientUnits="userSpaceOnUse" x1="0" y1="300" x2="0" y2="420"><stop offset="0" stop-color="#E9C880"/><stop offset="1" stop-color="#8A672C"/></linearGradient>
+<linearGradient id="screen" gradientUnits="userSpaceOnUse" x1="270" y1="400" x2="330" y2="460"><stop offset="0" stop-color="#26314D"/><stop offset="1" stop-color="#0B0E15"/></linearGradient>
+</defs>
+<g id="ground-shadow" transform="matrix(120 0 0 530 318 580)"><circle cx="0" cy="0" r="1" fill="url(#ground)"/></g>
+<g id="front-tyre">
+<path d="M273 66l-3 0M327 66l3 0M273 83l-3 0M327 83l3 0M273 100l-3 0M327 100l3 0M273 117l-3 0M327 117l3 0M273 134l-3 0M327 134l3 0M273 151l-3 0M327 151l3 0M273 168l-3 0M327 168l3 0M273 185l-3 0M327 185l3 0M273 202l-3 0M327 202l3 0M273 219l-3 0M327 219l3 0M273 236l-3 0M327 236l3 0M273 253l-3 0M327 253l3 0M273 270l-3 0M327 270l3 0M273 287l-3 0M327 287l3 0M273 304l-3 0M327 304l3 0M273 321l-3 0M327 321l3 0M273 338l-3 0M327 338l3 0" stroke="#2A303D" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="273" y="40" width="54" height="330" rx="21.6" fill="url(#tyreTop)" stroke="#3F475A" stroke-width="1.5"/>
+<path d="M292 60L308 60M282 77L288.5 77M311.5 77L318 77M292 94L308 94M282 111L288.5 111M311.5 111L318 111M292 128L308 128M282 145L288.5 145M311.5 145L318 145M292 162L308 162M282 179L288.5 179M311.5 179L318 179M292 196L308 196M282 213L288.5 213M311.5 213L318 213M292 230L308 230M282 247L288.5 247M311.5 247L318 247M292 264L308 264M282 281L288.5 281M311.5 281L318 281M292 298L308 298M282 315L288.5 315M311.5 315L318 315M292 332L308 332" stroke="#0B0E15" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M292 60L308 60M282 77L288.5 77M311.5 77L318 77M292 94L308 94M282 111L288.5 111M311.5 111L318 111M292 128L308 128M282 145L288.5 145M311.5 145L318 145M292 162L308 162M282 179L288.5 179M311.5 179L318 179M292 196L308 196M282 213L288.5 213M311.5 213L318 213M292 230L308 230M282 247L288.5 247M311.5 247L318 247M292 264L308 264M282 281L288.5 281M311.5 281L318 281M292 298L308 298M282 315L288.5 315M311.5 315L318 315M292 332L308 332" stroke="#3F475A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="rear-tyre">
+<path d="M269 796l-3 0M331 796l3 0M269 813l-3 0M331 813l3 0M269 830l-3 0M331 830l3 0M269 847l-3 0M331 847l3 0M269 864l-3 0M331 864l3 0M269 881l-3 0M331 881l3 0M269 898l-3 0M331 898l3 0M269 915l-3 0M331 915l3 0M269 932l-3 0M331 932l3 0M269 949l-3 0M331 949l3 0M269 966l-3 0M331 966l3 0M269 983l-3 0M331 983l3 0M269 1000l-3 0M331 1000l3 0M269 1017l-3 0M331 1017l3 0M269 1034l-3 0M331 1034l3 0M269 1051l-3 0M331 1051l3 0M269 1068l-3 0M331 1068l3 0" stroke="#2A303D" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="269" y="770" width="62" height="330" rx="24.8" fill="url(#tyreTop)" stroke="#3F475A" stroke-width="1.5"/>
+<path d="M292 790L308 790M278 807L286.5 807M313.5 807L322 807M292 824L308 824M278 841L286.5 841M313.5 841L322 841M292 858L308 858M278 875L286.5 875M313.5 875L322 875M292 892L308 892M278 909L286.5 909M313.5 909L322 909M292 926L308 926M278 943L286.5 943M313.5 943L322 943M292 960L308 960M278 977L286.5 977M313.5 977L322 977M292 994L308 994M278 1011L286.5 1011M313.5 1011L322 1011M292 1028L308 1028M278 1045L286.5 1045M313.5 1045L322 1045M292 1062L308 1062" stroke="#0B0E15" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M292 790L308 790M278 807L286.5 807M313.5 807L322 807M292 824L308 824M278 841L286.5 841M313.5 841L322 841M292 858L308 858M278 875L286.5 875M313.5 875L322 875M292 892L308 892M278 909L286.5 909M313.5 909L322 909M292 926L308 926M278 943L286.5 943M313.5 943L322 943M292 960L308 960M278 977L286.5 977M313.5 977L322 977M292 994L308 994M278 1011L286.5 1011M313.5 1011L322 1011M292 1028L308 1028M278 1045L286.5 1045M313.5 1045L322 1045M292 1062L308 1062" stroke="#3F475A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="swingarm">
+<path d="M336 760L352 760L350 940L336 948Z" fill="#3A4252" stroke="#6A7389" stroke-width="1.5"/>
+<path d="M264 760L248 760L250 940L264 948Z" fill="#3A4252" stroke="#6A7389" stroke-width="1.5"/>
+</g>
+<g id="fork">
+<path d="M334 206L346 206L350 420L336 420Z" fill="url(#goldTop)"/>
+<path d="M266 206L254 206L250 420L264 420Z" fill="url(#goldTop)"/>
+<path d="M331 196L348 196L349 300L333 300Z" fill="#D24000"/>
+<path d="M269 196L252 196L251 300L267 300Z" fill="#D24000"/>
+</g>
+<g id="front-fender">
+<path d="M300 150L314 160L327 220L334 300L346 350L344 420L300 430L256 420L254 350L266 300L273 220L286 160Z" fill="url(#fenderTop)" stroke-linejoin="round"/>
+<path d="M300 160L308 220L312 320L320 420L300 424L280 420L288 320L292 220Z" fill="#FF9A4D" fill-opacity=".55"/>
+<path d="M330 300L318 410" stroke="#8F2C00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M270 300L282 410" stroke="#8F2C00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="motor">
+<path d="M350 600L392 620L396 690L352 720Z" fill="#272C39" stroke="#59637A" stroke-width="1.5"/>
+<path d="M250 600L208 620L204 690L248 720Z" fill="#272C39" stroke="#59637A" stroke-width="1.5"/>
+<rect x="376" y="700" width="44" height="13" rx="4" fill="#A4AEC2"/>
+<rect x="180" y="700" width="44" height="13" rx="4" fill="#A4AEC2"/>
+</g>
+<g id="body">
+<path d="M300 478L256 482L222 520L216 566L234 640L242 740L238 800L260 880L300 900Z" fill="url(#bodyL)"/>
+<path d="M300 478L344 482L378 520L384 566L366 640L358 740L362 800L340 880L300 900Z" fill="url(#bodyR)"/>
+<path d="M300 478L330 482L346 540L338 590L300 600L262 590L254 540L270 482Z" fill="#FF9A4D" fill-opacity=".5"/>
+<path d="M360 530L374 548L362 630L352 640Z" fill="#8F2C00"/>
+<path d="M240 530L226 548L238 630L248 640Z" fill="#8F2C00"/>
+<path d="M300 850L260 868L266 930L286 1010L300 1030Z" fill="#D24000"/>
+<path d="M300 850L340 868L334 930L314 1010L300 1030Z" fill="#FF5000"/>
+<path d="M300 880L310 890L305 1000L300 1016L295 1000L290 890Z" fill="#FF9A4D" fill-opacity=".6"/>
+<rect x="286" y="1000" width="28" height="7" rx="3.5" fill="#FF2D2D"/>
+</g>
+<g id="seat">
+<path d="M300 562Q340 562 346 610Q350 680 346 740Q352 830 336 876Q328 890 300 890Q272 890 264 876Q248 830 254 740Q250 680 254 610Q260 562 300 562Z" fill="url(#seatTop)" stroke="#4A5163" stroke-width="2"/>
+<path d="M300 574Q330 574 335 614Q339 680 335 740Q340 826 326 868Q320 878 300 878Q280 878 274 868Q260 826 265 740Q261 680 265 614Q270 574 300 574Z" stroke="#59637A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<path d="M286 580Q274 582 274 620L272 740Q284 750 292 740L296 584Z" fill="url(#seatGloss)"/>
+<path d="M264 760Q300 772 336 760" stroke="#0B0E15" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="handlebar">
+<path d="M136 470L214 446Q240 438 260 438L340 438Q360 438 386 446L464 470" stroke="#343B4B" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M140 466L214 443Q240 435 260 435L340 435Q360 435 386 443L460 466" stroke="#B9C2D3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M418 459L492 482" stroke="url(#gripTop)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M182 459L108 482" stroke="url(#gripTop)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M426 461.5L490 481.5" stroke="#59637A" stroke-width="14" stroke-dasharray="1.5 7"/>
+<path d="M174 461.5L110 481.5" stroke="#59637A" stroke-width="14" stroke-dasharray="1.5 7"/>
+<rect x="383" y="436" width="26" height="28" rx="6" fill="#272C39" stroke="#6A7389" stroke-width="1.5"/>
+<rect x="191" y="436" width="26" height="28" rx="6" fill="#272C39" stroke="#6A7389" stroke-width="1.5"/>
+<path d="M392 436Q430 424 500 452" stroke="#A4AEC2" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M208 436Q170 424 100 452" stroke="#A4AEC2" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="dash">
+<path d="M252 408Q254 392 270 390L330 390Q346 392 348 408L342 470Q340 482 326 482L274 482Q260 482 258 470Z" fill="#1A1F2A" stroke="#59637A" stroke-width="2"/>
+<rect x="268" y="412" width="64" height="48" rx="7" fill="url(#screen)" stroke="#3F475A" stroke-width="1.5"/>
+<path d="M271 415L304 415L284 457L271 457Z" fill="#FFFFFF" fill-opacity=".12"/>
+</g>
+<g id="headlight">
+<path d="M264 372L336 372L346 394L254 394Z" fill="#FF5000"/>
+<path d="M272 368L328 368L332 378L268 378Z" fill="#EAF2FF"/>
+</g>
+</svg>
