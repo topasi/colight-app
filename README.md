@@ -3,7 +3,7 @@
   <img src="design/logo/d-combined-on-light.svg" alt="CoLight" width="220" />
 </picture>
 
-# colight-app
+# CoLight App
 
 Phone app for the CoLight motorcycle lighting controller. It is built with Expo and React Native, and pairs with the
 ESP32 firmware in [colight-controller](https://github.com/topasi/colight-controller).
