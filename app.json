@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "CoLight",
+    "slug": "colight-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "predictiveBackGestureEnabled": false
+    },
+    "backgroundColor": "#000000"
+  }
+}

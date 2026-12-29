@@ -1,0 +1,32 @@
+{
+  "printWidth": 100,
+  "overrides": [
+    {
+      "files": ["*.js"],
+      "options": {
+        "singleQuote": true,
+        "bracketSameLine": true,
+        "arrowParens": "avoid",
+        "trailingComma": "none"
+      }
+    },
+    {
+      "files": ["*.ts", "src/**/*.ts"],
+      "options": {
+        "singleQuote": true,
+        "bracketSameLine": false,
+        "arrowParens": "avoid",
+        "trailingComma": "all"
+      }
+    },
+    {
+      "files": "src/**/*.tsx",
+      "options": {
+        "singleQuote": true,
+        "arrowParens": "avoid",
+        "trailingComma": "all",
+        "bracketSameLine": false
+      }
+    }
+  ]
+}
